@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "2.1.5-beta",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.5-beta.apk",
-  "sha256": "42d9c9e3c2edb0f0df3d7b709a5fb9c5796107cceb96efdc6e711c925bce2621",
-  "notes": "Nueva pantalla de inicio de Mundo Play TV en vivo, accesos a categorías y eventos, mejoras visuales y conservación de las funciones estables de reproducción."
+  "versionCode": 66,
+  "versionName": "2.1.6-beta",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.6-beta.apk",
+  "sha256": "525585e5165b0ebd6b06e296b3e6c7e6af1889bbf1215c83e57cf20e1f744864",
+  "notes": "Inicio visual renovado: imágenes neón más grandes, botones claros para TV y Eventos, agenda simplificada, mejor espaciado y eliminación de textos duplicados."
 }
