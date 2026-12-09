@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "2.1.6-beta",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.6-beta.apk",
-  "sha256": "525585e5165b0ebd6b06e296b3e6c7e6af1889bbf1215c83e57cf20e1f744864",
-  "notes": "Inicio visual renovado: imágenes neón más grandes, botones claros para TV y Eventos, agenda simplificada, mejor espaciado y eliminación de textos duplicados."
+  "versionCode": 67,
+  "versionName": "2.1.7-beta",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.7-beta.apk",
+  "sha256": "98d77bda05e3931a4ea5c9b45209a3f6a321e9d299829280f97fb78a07620381",
+  "notes": "Rediseño completo del Inicio: portada fotográfica neón con controles nativos, categorías con identidad visual, panel de eventos con estadio y accesos recientes. Se conserva TV, Eventos y reproducción."
 }
