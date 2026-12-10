@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "2.1.12-beta",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.12-beta.apk",
-  "sha256": "96deda242e2ebe0a2858c521e743bde212108c79c79b0f60e98b9e7fff04ba1d",
-  "notes": "Corrección urgente de estabilidad: se retiró el rediseño de Configuración que provocaba cierres inesperados. Se conservan los nuevos íconos vectoriales y todas las funciones estables."
+  "versionCode": 73,
+  "versionName": "2.1.13-beta",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.13-beta.apk",
+  "sha256": "794065d98d244c0b88485df586e956e0193fdb31e9a1e1fb18c30d19a3d754bb",
+  "notes": "Configuración mejorada de forma segura: título más claro, cuenta activa identificada, versión visible en el botón de actualizaciones y cierre de sesión con texto más descriptivo. Sin cambios en ingreso, TV, Eventos ni reproductor."
 }
