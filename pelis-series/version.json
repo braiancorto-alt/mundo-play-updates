@@ -1,7 +1,7 @@
 {
-  "versionCode": 70,
-  "versionName": "2.1.10-beta",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.10-beta.apk",
-  "sha256": "c17479be18ee8d6d9bd7c956018ec90dbefcddca7cf8eff7ab118c4ee5e66eaf",
-  "notes": "Iconos superiores reemplazados por vectores Android reales: lupa limpia, actualización circular y engranaje estándar. Se eliminan definitivamente los dibujos gruesos o deformados y se conservan todas sus funciones."
+  "versionCode": 71,
+  "versionName": "2.1.11-beta",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.11-beta.apk",
+  "sha256": "0dc9ee7d29bed49216adf337d1042cf0535428aec3da9fa21519fa11871d3826",
+  "notes": "Configuración reorganizada: tarjeta de cuenta, sección Aplicación con versión y actualizaciones, bloque Cuenta y seguridad, cierre de sesión más claro y eliminación del botón redundante Volver al inicio."
 }
