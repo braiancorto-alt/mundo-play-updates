@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "2.1.8-beta",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.8-beta.apk",
-  "sha256": "b993b17edd55ab2cd5a5d02baed1db4dc37f57deae0658edf546cf04f905c110",
-  "notes": "Mejora visual y funcional de los accesos superiores: iconos de Buscar, Actualizar y Ajustes más nítidos y proporcionados. La búsqueda ahora usa textos de canales, Actualizar comprueba nuevas versiones y Ajustes abre la configuración."
+  "versionCode": 69,
+  "versionName": "2.1.9-beta",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.9-beta.apk",
+  "sha256": "9596da8668b7815af33b9b9e58d35a25771730ae4330655a1afe0517a51d2cde",
+  "notes": "Rediseño de los accesos superiores: lupa más clara, actualización con flecha circular y Ajustes con controles deslizantes. Iconos blancos, centrados y con el mismo grosor visual. Se mantienen sus funciones."
 }
