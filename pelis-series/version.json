@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "2.1.19-beta",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.19-beta.apk",
-  "sha256": "cb3f21d7e5cdc606cee245226d1f8f2eadf3eeb689d953b5d76a1d47162ac725",
-  "notes": "Corrige la búsqueda de actualizaciones para evitar copias antiguas de GitHub: cada consulta usa una dirección única y desactiva la caché. Mantiene los accesos directos funcionales de Argentina, Flow Argentina, Deportes y Noticias."
+  "versionCode": 80,
+  "versionName": "2.1.20-beta",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.20-beta.apk",
+  "sha256": "d94757494532229eedff8c30a70cfc001f8a97facd7b1b8885fd2c9688d4ba03",
+  "notes": "Versión estable de recuperación: corrige el cierre de la aplicación al cargar el inicio y mantiene los cuatro accesos directos de categorías. Se retiró el cambio experimental del actualizador."
 }
