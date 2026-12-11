@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "2.1.21-recovery",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.21-recovery.apk",
-  "sha256": "3710a0c2bffb7090ca7a7df85f3c3fb1c613265750eb06d250efe625d728ba01",
-  "notes": "Recuperación completa basada exactamente en la última versión que iniciaba sesión correctamente. Se retiraron temporalmente los cambios de accesos de categorías para priorizar el ingreso estable."
+  "versionCode": 82,
+  "versionName": "2.1.22-recovery",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.22-recovery.apk",
+  "sha256": "aeb5f9119aa7a7eea083c71a0c716d0c7a5af63e894138507d295a828b4caab6",
+  "notes": "Corrige el ingreso usando el servidor autorizado correcto http://newlatam.mx:80. Conserva la base estable de la última versión funcional, sin los cambios experimentales de categorías."
 }
