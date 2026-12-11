@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "2.1.14-beta",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.14-beta.apk",
-  "sha256": "66382d16c2244f8a1d13b00acfd6ad27a780dd776054ab88d6aab11daf9e2646",
-  "notes": "Nueva navegación inferior: íconos vectoriales consistentes para Inicio, TV y Eventos, estilo visual cian-violeta y estado activo funcional en las tres secciones. Se mantienen las acciones y funciones existentes."
+  "versionCode": 75,
+  "versionName": "2.1.15-beta",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.15-beta.apk",
+  "sha256": "8af411ef365019908e7863a5071b814aa4fa315843a71cf4c6f7839215d07745",
+  "notes": "Inicio corregido: barra inferior restaurada y fija, iconos vectoriales uniformes para las categorías, botones principales más limpios y portada más compacta. Se mantienen sin cambios el ingreso, los canales y el reproductor."
 }
