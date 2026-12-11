@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "2.1.16-beta",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.16-beta.apk",
-  "sha256": "708509da2ee3915a1967cad77bec14d51b3ed80651ef9f607694b935f036599e",
-  "notes": "Corrección completa del inicio: barra inferior reconstruida y fijada con Inicio, TV y Eventos funcionales; espacio negro eliminado; panel de Eventos con degradado oscuro para mejorar la lectura. Sin cambios en ingreso, canales ni reproductor."
+  "versionCode": 77,
+  "versionName": "2.1.17-beta",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.17-beta.apk",
+  "sha256": "e8af17670290b66ba5f768433e0c65c36c9feafa4002efd7a20efcf1f53838a6",
+  "notes": "Portada principal rediseñada: bloque más compacto, degradado oscuro para separar el texto del televisor, descripción simplificada y botones iguales de una sola línea para TV y Eventos. Se mantienen intactos los canales, la navegación y el reproductor."
 }
