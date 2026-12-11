@@ -1,7 +1,7 @@
 {
-  "versionCode": 80,
-  "versionName": "2.1.20-beta",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.20-beta.apk",
-  "sha256": "d94757494532229eedff8c30a70cfc001f8a97facd7b1b8885fd2c9688d4ba03",
-  "notes": "Versión estable de recuperación: corrige el cierre de la aplicación al cargar el inicio y mantiene los cuatro accesos directos de categorías. Se retiró el cambio experimental del actualizador."
+  "versionCode": 81,
+  "versionName": "2.1.21-recovery",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.21-recovery.apk",
+  "sha256": "3710a0c2bffb7090ca7a7df85f3c3fb1c613265750eb06d250efe625d728ba01",
+  "notes": "Recuperación completa basada exactamente en la última versión que iniciaba sesión correctamente. Se retiraron temporalmente los cambios de accesos de categorías para priorizar el ingreso estable."
 }
