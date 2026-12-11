@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "2.1.17-beta",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.17-beta.apk",
-  "sha256": "e8af17670290b66ba5f768433e0c65c36c9feafa4002efd7a20efcf1f53838a6",
-  "notes": "Portada principal rediseñada: bloque más compacto, degradado oscuro para separar el texto del televisor, descripción simplificada y botones iguales de una sola línea para TV y Eventos. Se mantienen intactos los canales, la navegación y el reproductor."
+  "versionCode": 78,
+  "versionName": "2.1.18-beta",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.1.18-beta.apk",
+  "sha256": "ff1030ee74d57411819c225a7da8335a3bf408dc883a0a7a67365760389a214a",
+  "notes": "Los cuatro accesos de categorías del inicio ya son funcionales: Argentina, Flow Argentina, Deportes y Noticias abren TV y seleccionan automáticamente la categoría correspondiente. Incluye carga del catálogo y aviso si una categoría no está disponible."
 }
