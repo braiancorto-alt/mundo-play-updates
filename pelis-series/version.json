@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "2.3.4",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.4.apk",
-  "sha256": "5b37446748b3b75145b475a1424c9ef03c94e592115a9a15f6a6a54d0e127fce",
-  "notes": "Guía de programación integrada al reproductor: programa actual, siguiente, horarios y progreso. El EPG carga en segundo plano sin demorar el inicio del canal y se actualiza al cambiar de canal."
+  "versionCode": 98,
+  "versionName": "2.3.5",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.5.apk",
+  "sha256": "5c96b93066c419148eeb741eedb2a3cf1dbf52a7f15f54ea43bec335b32ee93c",
+  "notes": "Cambio de canal corregido: botones propios de canal anterior y siguiente siempre visibles, compatibles con toque y control remoto. Conserva la guía de programación y la reproducción optimizada."
 }
