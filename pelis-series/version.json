@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "2.3.5",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.5.apk",
-  "sha256": "5c96b93066c419148eeb741eedb2a3cf1dbf52a7f15f54ea43bec335b32ee93c",
-  "notes": "Cambio de canal corregido: botones propios de canal anterior y siguiente siempre visibles, compatibles con toque y control remoto. Conserva la guía de programación y la reproducción optimizada."
+  "versionCode": 99,
+  "versionName": "2.3.6",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.6.apk",
+  "sha256": "05a24a6091ab9f0ad2ae66b6a98509cba16ed0918410828c6f8dd02f5c3cfa70",
+  "notes": "Buscador global de canales corregido: ahora encuentra canales por nombre desde cualquier pantalla. La categoría Adultos queda protegida con PIN 0000 y solicita la clave cada vez que se ingresa."
 }
