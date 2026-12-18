@@ -1,7 +1,7 @@
 {
-  "versionCode": 96,
-  "versionName": "2.3.3",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.3.apk",
-  "sha256": "547dd44197daa750047e00fec108e8a4b54d6eae6f9c29d693e2d7b642bf50c1",
-  "notes": "Migración estable a TV GO Premium: nuevas categorías de TV y eventos, Argentina Regionales en el inicio y reproducción directa optimizada por el puerto correcto para abrir los canales más rápido."
+  "versionCode": 97,
+  "versionName": "2.3.4",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.4.apk",
+  "sha256": "5b37446748b3b75145b475a1424c9ef03c94e592115a9a15f6a6a54d0e127fce",
+  "notes": "Guía de programación integrada al reproductor: programa actual, siguiente, horarios y progreso. El EPG carga en segundo plano sin demorar el inicio del canal y se actualiza al cambiar de canal."
 }
