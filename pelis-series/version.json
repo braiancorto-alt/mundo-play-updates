@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "2.3.8",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.8.apk",
-  "sha256": "7d875f8ad0988213d72fefd051a372505fa474a64a75fe0f0cd67cd08732b055",
-  "notes": "Servidor principal actualizado a https://tvgopremium.net:8080. Se unificaron el inicio de sesión, las categorías, la guía EPG y la reproducción de canales en el nuevo puerto. El diseño y las demás funciones permanecen sin cambios."
+  "versionCode": 102,
+  "versionName": "2.3.9",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.9.apk",
+  "sha256": "837be076ca5c93736f8ac217b2b066f582f3cb022227f3bae2d0ef538ef54a16",
+  "notes": "Corrección urgente del acceso al servidor: el puerto 8080 ahora utiliza HTTP, evitando el error Unable to parse TLS packet header. Inicio de sesión, categorías, EPG y canales permanecen unificados en el puerto 8080."
 }
