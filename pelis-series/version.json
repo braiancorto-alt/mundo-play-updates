@@ -1,7 +1,7 @@
 {
-  "versionCode": 94,
-  "versionName": "2.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.1.apk",
-  "sha256": "e5a01ae3cd683d137c1eadbffbce5267ba1d9a35d3a0962987f4ccdbad35fb14",
-  "notes": "Versión estable: ingreso más rápido a los canales, indicador de carga integrado, nombre real del canal en el reproductor, controles adaptados para TV en vivo y cambio al canal anterior o siguiente."
+  "versionCode": 95,
+  "versionName": "2.3.2",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.2.apk",
+  "sha256": "5ac4482840fe24ce1c8b904660244f4ef4f981e01618835fff4627839f21bf7c",
+  "notes": "Reproductor optimizado: inicio más ágil, búfer adaptado para TV en vivo, controles que se ocultan más rápido, nombre real del canal al cambiar anterior o siguiente y mensajes de reconexión más limpios."
 }
