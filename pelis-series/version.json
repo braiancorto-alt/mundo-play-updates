@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "2.3.7",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.7.apk",
-  "sha256": "6bf6cb24e6314221c0862f4a18e6052cc017395a06e38b5c05228a832dd6872b",
-  "notes": "Nuevo diseño unificado para los cuadros de diálogo: fondo oscuro, bordes redondeados, detalles violeta y cian, textos claros y botones acordes a Mundo Play. No modifica funciones."
+  "versionCode": 101,
+  "versionName": "2.3.8",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.8.apk",
+  "sha256": "7d875f8ad0988213d72fefd051a372505fa474a64a75fe0f0cd67cd08732b055",
+  "notes": "Servidor principal actualizado a https://tvgopremium.net:8080. Se unificaron el inicio de sesión, las categorías, la guía EPG y la reproducción de canales en el nuevo puerto. El diseño y las demás funciones permanecen sin cambios."
 }
