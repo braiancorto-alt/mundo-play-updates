@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "2.3.2",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.2.apk",
-  "sha256": "5ac4482840fe24ce1c8b904660244f4ef4f981e01618835fff4627839f21bf7c",
-  "notes": "Reproductor optimizado: inicio más ágil, búfer adaptado para TV en vivo, controles que se ocultan más rápido, nombre real del canal al cambiar anterior o siguiente y mensajes de reconexión más limpios."
+  "versionCode": 96,
+  "versionName": "2.3.3",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.3.apk",
+  "sha256": "547dd44197daa750047e00fec108e8a4b54d6eae6f9c29d693e2d7b642bf50c1",
+  "notes": "Migración estable a TV GO Premium: nuevas categorías de TV y eventos, Argentina Regionales en el inicio y reproducción directa optimizada por el puerto correcto para abrir los canales más rápido."
 }
