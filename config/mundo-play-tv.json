@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "updatedAt": "2026-12-20T18:40:00-03:00",
+  "servers": [
+    {
+      "id": "primary",
+      "name": "TV GO Premium",
+      "baseUrl": "http://tvgopremium.net:8080",
+      "enabled": true,
+      "priority": 1
+    }
+  ],
+  "categories": {
+    "order": [
+      "ARGENTINA",
+      "FLOW ARGENTINA",
+      "DEPORTES ARGENTINA",
+      "NOTICIAS",
+      "EVENTOS"
+    ],
+    "hidden": [],
+    "rename": {}
+  },
+  "channels": {
+    "hidden": [],
+    "featured": [],
+    "rename": {},
+    "categoryOverride": {}
+  },
+  "adult": {
+    "enabled": true,
+    "pin": "0000"
+  },
+  "maintenance": {
+    "enabled": false,
+    "title": "Estamos mejorando el servicio",
+    "message": "Volvé a intentar en unos minutos."
+  }
+}
