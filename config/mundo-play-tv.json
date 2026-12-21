@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 3,
-  "updatedAt": "2026-12-21T07:05:00-03:00",
+  "revision": 4,
+  "updatedAt": "2026-12-21T13:13:57.326Z",
   "servers": [
     {
       "id": "primary",
@@ -14,9 +14,9 @@
   "categories": {
     "order": [
       "ARGENTINA",
+      "ARGENTINA REGIONALES",
       "⚽ DEPORTES ARGENTINA",
       "⭐⚽ DAZN | MOVISTAR | SKY",
-      "⚽ DEPORTES CHILE",
       "♻️ CINE / SERIES [SD | HD]",
       "♻️ CULTURA",
       "♻️ INFANTIL",
@@ -25,7 +25,6 @@
       "♻️ RELIGIÓN",
       "♻️ TELENOVELAS",
       "♻️ VARIEDADES",
-      "ARGENTINA REGIONALES",
       "BRASIL",
       "CENTROAMÉRICA",
       "COLOMBIA",
@@ -36,9 +35,9 @@
     ],
     "orderIds": [
       "46",
+      "359",
       "326",
       "358",
-      "330",
       "35",
       "39",
       "2",
@@ -47,7 +46,6 @@
       "112",
       "49",
       "80",
-      "359",
       "140",
       "89",
       "40",
@@ -57,6 +55,7 @@
       "50"
     ],
     "hidden": [
+      "⚽ DEPORTES CHILE",
       "⭐ EVENTOS DEL DIA ",
       "CANAL TVGO",
       "ONDEMAN TVGO",
@@ -99,6 +98,7 @@
       "RADIOS VENEZUELA"
     ],
     "hiddenIds": [
+      "330",
       "202",
       "342",
       "346",
