@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "2.4.5",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.5.apk",
-  "sha256": "1041914aa7a085a7e85d7ab3f548c075a7c1f53ddb6a598d9ca484d49b6311c2",
-  "notes": "Agrega en la grilla TV un botón claramente identificado para actualizar canales, categorías y logos sin actualizar la aplicación. Informa en pantalla si la actualización se completó o falló."
+  "versionCode": 109,
+  "versionName": "2.4.6",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.6.apk",
+  "sha256": "441d8051f627d9968e3eb8b28f5a457a6c52f5b3c01a9601395667d02883ab09",
+  "notes": "Conecta la grilla TV con los servidores activos publicados desde Mundo Play Admin, respetando su prioridad y respaldo. Mantiene la sincronización de categorías, canales ocultos y demás ediciones remotas."
 }

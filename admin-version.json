@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/Mundo-Play-Admin-1.2.0.apk",
+  "sha256": "f27bf57330fbc5a4ed87d436bd17b4b1f93546c5b1a239408f0b18cf9f44b469",
+  "notes": "Guarda automáticamente servidores y ediciones, recupera borradores al abrir y conserva correctamente los identificadores de categorías y canales al publicar."
+}
