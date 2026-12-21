@@ -1,7 +1,7 @@
 {
-  "versionCode": 107,
-  "versionName": "2.4.4",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.4.apk",
-  "sha256": "502f1704108d256f31995815538f24f59af6102faf53bb834a2a270caa08e537",
-  "notes": "La grilla TV ahora muestra solamente las categorías seleccionadas desde el panel. Eventos queda exclusivamente en su sección independiente y no vuelve a aparecer en TV aunque cambie la lista del proveedor."
+  "versionCode": 108,
+  "versionName": "2.4.5",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.5.apk",
+  "sha256": "1041914aa7a085a7e85d7ab3f548c075a7c1f53ddb6a598d9ca484d49b6311c2",
+  "notes": "Agrega en la grilla TV un botón claramente identificado para actualizar canales, categorías y logos sin actualizar la aplicación. Informa en pantalla si la actualización se completó o falló."
 }
