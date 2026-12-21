@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "2.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.5.0.apk",
-  "sha256": "e22bbcd513c356ec1664ad38cc13409421c0f6bf80e55f4c967b30009e625685",
-  "notes": "Actualización de rendimiento y diseño: reduce el búfer inicial y los tiempos de conexión, acelera el ingreso a canales, respeta el servidor activo y agrega animaciones premium ligeras en grilla, selección y carga del reproductor."
+  "versionCode": 111,
+  "versionName": "2.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.5.1.apk",
+  "sha256": "308148d6acf09306ee07da73440cebd62b6f925261c7919af831f95172f9743b",
+  "notes": "Agrega EPG premium vinculada al servidor activo: programa actual y siguiente, horarios, barra de avance cian y posición del canal dentro de la categoría. La información se actualiza automáticamente al hacer zapping."
 }
