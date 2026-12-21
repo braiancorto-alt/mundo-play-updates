@@ -1,7 +1,7 @@
 {
-  "versionCode": 103,
-  "versionName": "2.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.0.apk",
-  "sha256": "8b281d3c8b7000dcb5a1ef88ec28291178adb8cc87d0a9241d8fe70a55ebb475",
-  "notes": "Nueva pantalla TV en formato grilla continua: categorías identificadas, contador real y canales visibles en filas horizontales sin entrar en carpetas. La grilla se sincroniza con el servidor y respeta el orden y la visibilidad publicados desde Mundo Play Admin. Se conservan el PIN 0000 para Adultos, el reproductor y el cambio de canal."
+  "versionCode": 104,
+  "versionName": "2.4.1",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.1.apk",
+  "sha256": "c10cd49d4af2b452776485f73fc11506e09bc5cc3d981ec92d401b7a10bcec16",
+  "notes": "Corrección de la nueva grilla TV: restablece la comunicación con el catálogo para mostrar categorías y canales. También corrige el margen superior para evitar la superposición con la barra de estado."
 }
