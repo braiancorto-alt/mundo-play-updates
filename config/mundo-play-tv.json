@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 4,
-  "updatedAt": "2026-12-21T13:13:57.326Z",
+  "revision": 5,
+  "updatedAt": "2026-12-21T13:23:05.628Z",
   "servers": [
     {
       "id": "primary",
@@ -16,7 +16,6 @@
       "ARGENTINA",
       "ARGENTINA REGIONALES",
       "⚽ DEPORTES ARGENTINA",
-      "⭐⚽ DAZN | MOVISTAR | SKY",
       "♻️ CINE / SERIES [SD | HD]",
       "♻️ CULTURA",
       "♻️ INFANTIL",
@@ -31,13 +30,13 @@
       "PARAGUAY",
       "PERÚ",
       "URUGUAY",
+      "⭐⚽ DAZN | MOVISTAR | SKY",
       "❌ ADULTOS❌"
     ],
     "orderIds": [
       "46",
       "359",
       "326",
-      "358",
       "35",
       "39",
       "2",
@@ -52,6 +51,7 @@
       "83",
       "44",
       "75",
+      "358",
       "50"
     ],
     "hidden": [
