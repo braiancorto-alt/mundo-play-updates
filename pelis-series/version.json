@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "2.4.2",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.2.apk",
-  "sha256": "1383928fd77e497db6a4b34f0da102efcc628ab159d875a19513882f770eb2b4",
-  "notes": "Corrección reforzada de la grilla TV: admite ambos puentes internos, muestra la revisión instalada y detalla cualquier error de catálogo. Mantiene la corrección del margen superior."
+  "versionCode": 106,
+  "versionName": "2.4.3",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.3.apk",
+  "sha256": "f3e2ac73cdf483f4e17aabdb321dc1623302df19ce4c9e8f0179f11daa8f9d97",
+  "notes": "Restaura el dibujado completo de la grilla TV por categorías, con cantidad de canales, logos, desplazamiento horizontal y reproducción directa. Conserva la sincronización automática con la lista original."
 }
