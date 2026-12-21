@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "2.3.9",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.3.9.apk",
-  "sha256": "837be076ca5c93736f8ac217b2b066f582f3cb022227f3bae2d0ef538ef54a16",
-  "notes": "Corrección urgente del acceso al servidor: el puerto 8080 ahora utiliza HTTP, evitando el error Unable to parse TLS packet header. Inicio de sesión, categorías, EPG y canales permanecen unificados en el puerto 8080."
+  "versionCode": 103,
+  "versionName": "2.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.0.apk",
+  "sha256": "8b281d3c8b7000dcb5a1ef88ec28291178adb8cc87d0a9241d8fe70a55ebb475",
+  "notes": "Nueva pantalla TV en formato grilla continua: categorías identificadas, contador real y canales visibles en filas horizontales sin entrar en carpetas. La grilla se sincroniza con el servidor y respeta el orden y la visibilidad publicados desde Mundo Play Admin. Se conservan el PIN 0000 para Adultos, el reproductor y el cambio de canal."
 }
