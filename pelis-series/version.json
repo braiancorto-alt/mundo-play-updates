@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "2.4.3",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.3.apk",
-  "sha256": "f3e2ac73cdf483f4e17aabdb321dc1623302df19ce4c9e8f0179f11daa8f9d97",
-  "notes": "Restaura el dibujado completo de la grilla TV por categorías, con cantidad de canales, logos, desplazamiento horizontal y reproducción directa. Conserva la sincronización automática con la lista original."
+  "versionCode": 107,
+  "versionName": "2.4.4",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.4.4.apk",
+  "sha256": "502f1704108d256f31995815538f24f59af6102faf53bb834a2a270caa08e537",
+  "notes": "La grilla TV ahora muestra solamente las categorías seleccionadas desde el panel. Eventos queda exclusivamente en su sección independiente y no vuelve a aparecer en TV aunque cambie la lista del proveedor."
 }

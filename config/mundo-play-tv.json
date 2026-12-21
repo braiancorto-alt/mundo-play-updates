@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 2,
-  "updatedAt": "2026-12-21T01:25:13.231Z",
+  "revision": 3,
+  "updatedAt": "2026-12-21T07:05:00-03:00",
   "servers": [
     {
       "id": "primary",
@@ -13,7 +13,6 @@
   ],
   "categories": {
     "order": [
-      "⭐ EVENTOS DEL DIA ",
       "ARGENTINA",
       "⚽ DEPORTES ARGENTINA",
       "⭐⚽ DAZN | MOVISTAR | SKY",
@@ -36,7 +35,6 @@
       "❌ ADULTOS❌"
     ],
     "orderIds": [
-      "202",
       "46",
       "326",
       "358",
@@ -100,6 +98,7 @@
       "RADIOS VENEZUELA"
     ],
     "hiddenIds": [
+      "202",
       "342",
       "346",
       "341",
