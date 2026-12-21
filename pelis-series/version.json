@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "2.5.2",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.5.2.apk",
-  "sha256": "b917a88890a1ba5d1c9d9a55d66644b51f3b70fca96884480139a9e45791f971",
-  "notes": "Versión de recuperación estable. Corrige el cierre introducido en 2.5.1 y conserva las mejoras de velocidad, servidor activo, animaciones y carga premium de la versión 2.5.0."
+  "versionCode": 113,
+  "versionName": "2.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.0.apk",
+  "sha256": "1d1f188df56c49676022390f13b9de4fd591adc04836ff7636ce8ed40170dba0",
+  "notes": "Diseño adaptable automático para celular, Android TV y TV Box. En televisores incorpora grilla horizontal optimizada, textos y tarjetas visibles a distancia, foco luminoso y navegación completa con control remoto."
 }
