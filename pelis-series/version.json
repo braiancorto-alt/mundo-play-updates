@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "2.6.1",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.1.apk",
-  "sha256": "4dffc2c6f6e23695649087236db7f6c8bdbc9f85faaf3085fcb21cf0affd47dd",
-  "notes": "Nuevo inicio optimizado para Android TV y TV Box. Mejora la detección automática del televisor y activa botones grandes, foco visible y navegación clara con control remoto, sin cambiar el diseño del celular."
+  "versionCode": 115,
+  "versionName": "2.6.2",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.2.apk",
+  "sha256": "578352a941bb09ac70e56b8eb94b541b49a6f3dc9a95a3fec96dcd5524b9a708",
+  "notes": "Nuevo inicio premium adaptable: menú lateral y navegación con foco para TV/TV Box; accesos rápidos y barra inferior optimizados para celular. Conserva TV en vivo, películas, series, eventos, búsqueda, Mi lista y ajustes."
 }
