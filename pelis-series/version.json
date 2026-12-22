@@ -1,7 +1,7 @@
 {
-  "versionCode": 115,
-  "versionName": "2.6.2",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.2.apk",
-  "sha256": "578352a941bb09ac70e56b8eb94b541b49a6f3dc9a95a3fec96dcd5524b9a708",
-  "notes": "Nuevo inicio premium adaptable: menú lateral y navegación con foco para TV/TV Box; accesos rápidos y barra inferior optimizados para celular. Conserva TV en vivo, películas, series, eventos, búsqueda, Mi lista y ajustes."
+  "versionCode": 116,
+  "versionName": "2.6.3",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.3.apk",
+  "sha256": "6f4d51748c5af2a17aea5cf29f1e38a8e33f927d03ba256144ecfdfed09a5204",
+  "notes": "Versión de recuperación estable. Corrige el cierre al abrir carpetas y restaura la navegación funcional mientras se reconstruye el nuevo inicio premium."
 }
