@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "2.6.9",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.9.apk",
-  "sha256": "99b5cecd54d72666931435c6d8dec770df49d7cbbf7b12f3df69933beca09d6b",
-  "notes": "Corrección urgente de navegación: TV, Películas, Series, Eventos y Adultos ahora usan exactamente los mismos cinco archivos de iconos premium, sin cambios visuales al pasar de una sección a otra."
+  "versionCode": 123,
+  "versionName": "2.7.0",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.7.0.apk",
+  "sha256": "e74f596bde76a62645e149f6269dc631f1eb08731d6a6dbb45c74e02209ad3ee",
+  "notes": "Corrección definitiva: se eliminó la barra web duplicada de TV. Todas las secciones ahora usan una única barra nativa Android, con los mismos iconos, tamaños, colores y comportamiento."
 }
