@@ -1,7 +1,7 @@
 {
-  "versionCode": 124,
-  "versionName": "2.7.1",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.7.1.apk",
-  "sha256": "fd0320a3fae5f8cf2a1dbaefcb8da11a3ce58117a319150b35353c9f1adb7b66",
-  "notes": "Versión de recuperación estable. Revierte la integración que causaba el cierre al iniciar y conserva los iconos premium de la versión estable anterior."
+  "versionCode": 126,
+  "versionName": "2.7.3",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.7.3.apk",
+  "sha256": "b3ad0cf09f84ef534884e8a69dd01762dc86df23beb93f957b489353c372a220",
+  "notes": "Navegación premium unificada: los mismos iconos en TV, Películas, Series, Eventos y Adultos. Encabezado limpio y dinámico según la sección, sin mostrar el número de versión."
 }
