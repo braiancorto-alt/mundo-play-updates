@@ -1,7 +1,7 @@
 {
-  "versionCode": 130,
-  "versionName": "2.7.7",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.7.7.apk",
-  "sha256": "425eb9d3201a48102e13358a6d42ba8368cc8d33678c561e0dccfdbf06f0dafb",
-  "notes": "Reproductor renovado: elimina los controles centrales, permite cambiar de canal deslizando arriba o abajo y mantiene el canal actual reproduciéndose hasta que el siguiente esté listo."
+  "versionCode": 131,
+  "versionName": "2.7.8",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.7.8.apk",
+  "sha256": "94a09569a4ce934d516147a5b44da8be988dd33e39e25c0850aa22041a83b264",
+  "notes": "Cambio inteligente de canales: muestra logo y nombre al deslizar, mantiene el canal actual durante la carga y salta automáticamente señales caídas respetando la dirección elegida."
 }
