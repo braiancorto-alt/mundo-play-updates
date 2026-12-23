@@ -1,7 +1,7 @@
 {
-  "versionCode": 121,
-  "versionName": "2.6.8",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.8.apk",
-  "sha256": "8463ab3fcf9c0a416d0db19970c4e470932c792aec83ae8fe95615082c62410d",
-  "notes": "Iconos premium vectoriales y uniformes para TV, Películas, Series, Eventos y Adultos. Se corrigió el símbolo defectuoso de Adultos y se unificó la navegación visual."
+  "versionCode": 122,
+  "versionName": "2.6.9",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.9.apk",
+  "sha256": "99b5cecd54d72666931435c6d8dec770df49d7cbbf7b12f3df69933beca09d6b",
+  "notes": "Corrección urgente de navegación: TV, Películas, Series, Eventos y Adultos ahora usan exactamente los mismos cinco archivos de iconos premium, sin cambios visuales al pasar de una sección a otra."
 }
