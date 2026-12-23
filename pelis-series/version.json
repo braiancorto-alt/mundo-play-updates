@@ -1,7 +1,7 @@
 {
-  "versionCode": 123,
-  "versionName": "2.7.0",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.7.0.apk",
-  "sha256": "e74f596bde76a62645e149f6269dc631f1eb08731d6a6dbb45c74e02209ad3ee",
-  "notes": "Corrección definitiva: se eliminó la barra web duplicada de TV. Todas las secciones ahora usan una única barra nativa Android, con los mismos iconos, tamaños, colores y comportamiento."
+  "versionCode": 124,
+  "versionName": "2.7.1",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.7.1.apk",
+  "sha256": "fd0320a3fae5f8cf2a1dbaefcb8da11a3ce58117a319150b35353c9f1adb7b66",
+  "notes": "Versión de recuperación estable. Revierte la integración que causaba el cierre al iniciar y conserva los iconos premium de la versión estable anterior."
 }
