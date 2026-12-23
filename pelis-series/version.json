@@ -1,7 +1,7 @@
 {
-  "versionCode": 133,
-  "versionName": "2.8.0",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.8.0.apk",
-  "sha256": "b6a87709b9a4f9bbe4c7865cc9fdec4020d1236457e5369c419e4c4085cb68af",
-  "notes": "Recuperación estable: restaura el reproductor que abría correctamente los canales y retira temporalmente el cambio por gestos que provocaba cierres."
+  "versionCode": 134,
+  "versionName": "2.8.1",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.8.1.apk",
+  "sha256": "c7b9cabda3a6f959dc9349e322f344d88c5be18f3f607feadb4cfaeb5ff782e8",
+  "notes": "Reproductor corregido: en películas y series quedan únicamente retroceder 10 segundos, reproducir o pausar y adelantar 10 segundos. Se eliminan los botones que enviaban a canales de TV."
 }
