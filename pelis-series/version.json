@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "2.6.3",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.3.apk",
-  "sha256": "6f4d51748c5af2a17aea5cf29f1e38a8e33f927d03ba256144ecfdfed09a5204",
-  "notes": "Versión de recuperación estable. Corrige el cierre al abrir carpetas y restaura la navegación funcional mientras se reconstruye el nuevo inicio premium."
+  "versionCode": 119,
+  "versionName": "2.6.6",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.6.apk",
+  "sha256": "0de85aabca642c90a4046ae3d42947c893d2b04732e7a63484a8965c1b2d45f5",
+  "notes": "Nuevo inicio móvil directo en TV. Navegación entre TV, Películas, Series y Eventos; Adultos protegido antes de mostrar contenido; cambio de canal sin pantalla negra."
 }
