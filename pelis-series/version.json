@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "2.6.7",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.7.apk",
-  "sha256": "f86fb7c72ed272984cd13eed509e0385f0d62e1aaf4eb82bae9314abb5517173",
-  "notes": "Navegación móvil uniforme con TV, Películas, Series, Eventos y Adultos; iconos diferenciados; tarjetas y logos de canales más compactos; Adultos protegido por PIN."
+  "versionCode": 121,
+  "versionName": "2.6.8",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.6.8.apk",
+  "sha256": "8463ab3fcf9c0a416d0db19970c4e470932c792aec83ae8fe95615082c62410d",
+  "notes": "Iconos premium vectoriales y uniformes para TV, Películas, Series, Eventos y Adultos. Se corrigió el símbolo defectuoso de Adultos y se unificó la navegación visual."
 }
