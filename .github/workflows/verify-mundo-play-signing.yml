@@ -1,0 +1,32 @@
+name: Verify Mundo Play signing key
+on:
+  push:
+    branches: [codex/verificar-firma-282]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Sign a temporary test file and compare the public certificate
+        shell: bash
+        env:
+          KEYSTORE_BASE64: ${{ secrets.MUNDO_PLAY_SIGNING_KEYSTORE_BASE64 }}
+          SIGNING_PASSWORD: ${{ secrets.MUNDO_PLAY_SIGNING_PASSWORD }}
+          EXPECTED_SHA256: D0:16:FA:56:FC:4A:F0:2B:44:6C:B5:04:C8:BD:C4:E6:63:05:86:0A:54:76:73:73:C2:79:35:06:D3:F1:95:A7
+        run: |
+          test -n "$KEYSTORE_BASE64"
+          test -n "$SIGNING_PASSWORD"
+          umask 077
+          work="$(mktemp -d)"
+          trap 'rm -rf "$work"' EXIT
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$work/release.p12"
+          printf '%s\n' 'Mundo Play signing verification' > "$work/probe.txt"
+          jar --create --file "$work/probe.jar" -C "$work" probe.txt
+          jarsigner -keystore "$work/release.p12" -storetype PKCS12 \
+            -storepass:env SIGNING_PASSWORD "$work/probe.jar" mundoplay
+          jarsigner -verify "$work/probe.jar"
+          fingerprint="$(LC_ALL=C keytool -printcert -jarfile "$work/probe.jar" | awk '/SHA256:/{print $2; exit}')"
+          test "$fingerprint" = "$EXPECTED_SHA256"
+          echo 'Signing succeeded and the certificate matches Mundo Play 2.8.2.'
