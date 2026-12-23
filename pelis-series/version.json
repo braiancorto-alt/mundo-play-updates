@@ -1,7 +1,7 @@
 {
-  "versionCode": 127,
-  "versionName": "2.7.4",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.7.4.apk",
-  "sha256": "fdf72196740d3b4aef37bd05fea06f8778d40fef52bac4cd28db9db3b6505df3",
-  "notes": "Corrige la superposición y los cuadros negros al cambiar entre TV, Películas, Series y Eventos. Navegación directa a cada sección y botón de Ajustes restaurado en TV."
+  "versionCode": 128,
+  "versionName": "2.7.5",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/pelis-series/Mundo-Play-2.7.5.apk",
+  "sha256": "331c9c963cdc61162e129f77ba9f863dbb18fe84ac11ef3d0666390e52c44e96",
+  "notes": "Unifica completamente el diseño de la barra inferior: mismo fondo redondeado, iconos, tamaños y selección en TV, Películas, Series, Eventos y Adultos. Mantiene Ajustes visible y elimina transiciones defectuosas."
 }
