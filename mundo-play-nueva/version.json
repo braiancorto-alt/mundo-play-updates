@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.7",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.7.apk",
-  "sha256": "ad642cf7f329cd8c266992482fdb9b2b92f533bac211e363c7644861abd71c21",
-  "notes": "Continuar viendo en Películas y Series. Retomá desde la última posición, consultá el tiempo restante, quitá títulos y seguí con el próximo episodio. Para celular, Android TV y TV Box. Requiere la firma nueva de la 1.0.6 del ZIP."
+  "versionCode": 10,
+  "versionName": "1.0.8",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.8.apk",
+  "sha256": "d5224d4b0b9e103b82533e6b06756350067c8ab3ed9ce1d6bfc62c6f2c328e7f",
+  "notes": "Nueva ficha de series con selector de temporadas y episodios, Continuar viendo, capítulos vistos y Mi lista. Para celular, Android TV y TV Box. Compatible con la 1.0.7 y la 1.0.6 del ZIP."
 }
