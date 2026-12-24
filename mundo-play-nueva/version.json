@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.11",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.11.apk",
-  "sha256": "0e2834006fbe52179055a19d91ff9e61113622e42c13546cfc3a3890e367f976",
-  "notes": "Mundo Play estrena Últimos vistos, Favoritos ordenables, programación actual y siguiente, Último canal y miniguía sin salir del reproductor. Para celular, Android TV y TV Box."
+  "versionCode": 14,
+  "versionName": "1.0.12",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.12.apk",
+  "sha256": "8897cecaa974a626bbf16ac1cf54916b73eba962af8876b24d97d66a7862f23d",
+  "notes": "Mundo Play renueva el reproductor de TV con resolución de video, zapping rápido, reconexión automática, guía ampliada y Eventos por horario y estado. Para celular, Android TV y TV Box."
 }
