@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.2.apk",
-  "sha256": "f945a86ea90f7a1a0bed0df4b0044ee05e3dd587e5e3981701a58c269044e683",
-  "notes": "Si falla un canal, podés reintentar o pasar al siguiente. Los cambios rápidos cargan solo el último canal elegido."
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.3.apk",
+  "sha256": "781389d405ca78feb811cbc3bf63fb7799f500eb15adc675d1580a682b6a2860",
+  "notes": "Controles separados para TV, Pelis y Series, con siguiente episodio cuando está disponible."
 }
