@@ -30,6 +30,11 @@ jobs:
           work="$(mktemp -d)"
           trap 'rm -rf "$work"' EXIT
           printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$work/release.p12"
+          if [[ "$(sha256sum "$work/release.p12" | cut -d' ' -f1)" != "f5e248a052f428a52c8e1cd2022fa8ecdf9d58cdf55704ded2e143823a2e8c34" ]]; then
+            echo "::error::The decoded file differs from the local original backup."
+            exit 1
+          fi
+          echo 'The decoded file matches the local original backup byte for byte.'
           printf '%s\n' 'Mundo Play signing verification' > "$work/probe.txt"
           jar --create --file "$work/probe.jar" -C "$work" probe.txt
           jarsigner -keystore "$work/release.p12" -storetype PKCS12 \
