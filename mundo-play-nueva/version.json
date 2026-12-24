@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.1.apk",
-  "sha256": "c713699c6a4388071eefdf1049a40ae4fb5f0c7d755e67f1d27c06337a3a3c29",
-  "notes": "Corrección del cambio de canal y de la reconexión de TV en vivo."
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.2.apk",
+  "sha256": "f945a86ea90f7a1a0bed0df4b0044ee05e3dd587e5e3981701a58c269044e683",
+  "notes": "Si falla un canal, podés reintentar o pasar al siguiente. Los cambios rápidos cargan solo el último canal elegido."
 }
