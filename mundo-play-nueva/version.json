@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
+  "versionCode": 27,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.24",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.24.apk",
-  "sha256": "44097da953021acf1f0b950c6ceb9a297cb5426f88e1dcb46354d19c933ae607",
-  "notes": "TV sin estrellas en las tarjetas. Movete directamente entre canales y mantené OK o el dedo sobre uno para agregarlo o quitarlo de Favoritos."
+  "versionName": "1.0.25",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.25.apk",
+  "sha256": "f0ead6310a38777c14bde99889ac23c965285c3fd3cdc25163c87ab9ca6e2709",
+  "notes": "TV en vivo. Los controles y la miniguía se ocultan tras 2,5 segundos de inactividad. Pulsá OK o tocá la pantalla para volver a verlos."
 }
