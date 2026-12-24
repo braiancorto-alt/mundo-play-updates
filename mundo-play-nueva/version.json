@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
+  "versionCode": 22,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.19",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.19.apk",
-  "sha256": "302835c78e273ed835e84c6a7cf9206354bc1769d374ef8b36ec48c8cd4d9295",
-  "notes": "Mi cuenta en Ajustes con vencimiento, conexiones disponibles y renovación por WhatsApp. Inicio y Atrás vuelven a la grilla de TV desde Películas y Series."
+  "versionName": "1.0.20",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.20.apk",
+  "sha256": "2a3a4b4756e3e992bf8868b44f53e0d7617e5a989d02cdabf37dedc435289a36",
+  "notes": "Películas y Series estrenan la grilla de TV con pósteres, buscador, carpetas, Continuar viendo y Mi lista. Navegá con el control remoto o la pantalla táctil."
 }
