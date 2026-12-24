@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
+  "versionCode": 24,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.21",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.21.apk",
-  "sha256": "99df75a54de44d7a247a86f17f2f13818086cfb55926145e2d76a56b9453db0e",
-  "notes": "Catálogo automático cada 6 horas, actualización manual, novedades y listado de canales por carpeta en Ajustes. Orden de TV y logos renovados."
+  "versionName": "1.0.22",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.22.apk",
+  "sha256": "4cbd52ae032d06ceeb6d62675bd61b62526a947affe2f6d2e09e6df73fd43349",
+  "notes": "Agenda visual de Eventos, filtros por deporte y Disney+ cuando esté disponible, señales alternativas y recordatorios."
 }
