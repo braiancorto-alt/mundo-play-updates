@@ -44,3 +44,4 @@ jobs:
           echo 'Signing succeeded and the certificate matches Mundo Play 2.8.2.'
 # Run verification after configuring original signing secrets.
 # Retry after the original keystore secret was saved.
+# Verify after GitHub confirmed the keystore secret was added.
