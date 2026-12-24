@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.1.apk",
+  "sha256": "c713699c6a4388071eefdf1049a40ae4fb5f0c7d755e67f1d27c06337a3a3c29",
+  "notes": "Corrección del cambio de canal y de la reconexión de TV en vivo."
+}
