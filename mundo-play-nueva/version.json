@@ -1,7 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.13",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.13.apk",
-  "sha256": "c4ddcec0b7f3c8c6c031b7f1be03d62b4c65ebff3b67e6b56f0d990971f4ad86",
-  "notes": "Multivista desde TV y el reproductor. Dos o tres canales, imagen en imagen, audio seleccionable y combinaciones guardadas. Hasta tres señales según tu cuenta y el equipo."
+  "versionCode": 16,
+  "mandatory": false,
+  "minVersionCode": 0,
+  "versionName": "1.0.14",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.14.apk",
+  "sha256": "6d14109f758712dba649951339fbbb86ffe0d036662a4a503f330bc6c594c795",
+  "notes": "Nueva bienvenida, vencimiento de la suscripción y soporte por WhatsApp con QR. Mejoras de rendimiento, conexión y actualizaciones."
 }
