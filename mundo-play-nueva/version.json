@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.8",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.8.apk",
-  "sha256": "d5224d4b0b9e103b82533e6b06756350067c8ab3ed9ce1d6bfc62c6f2c328e7f",
-  "notes": "Nueva ficha de series con selector de temporadas y episodios, Continuar viendo, capítulos vistos y Mi lista. Para celular, Android TV y TV Box. Compatible con la 1.0.7 y la 1.0.6 del ZIP."
+  "versionCode": 11,
+  "versionName": "1.0.9",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.9.apk",
+  "sha256": "ad6073070ec2415c26ee3e847947fdab644d3a81faa1a00f22343271f8854471",
+  "notes": "Nuevo Inicio en Películas y Series con banner dinámico, Continuar viendo, Mi lista y carruseles de novedades, recomendaciones y géneros. Para celular, Android TV y TV Box."
 }
