@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
+  "versionCode": 16,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.15",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.15.apk",
-  "sha256": "f87cecd2f9140fa0e951672226a15e715d4bac45ef37f13cbbcec105e37ff699",
-  "notes": "Mi cuenta en Ajustes. Consultá tu suscripción y conexiones disponibles, recibí avisos de vencimiento y solicitá la renovación por WhatsApp desde el celular o con QR en TV."
+  "versionName": "1.0.14",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.14.apk",
+  "sha256": "6d14109f758712dba649951339fbbb86ffe0d036662a4a503f330bc6c594c795",
+  "notes": "Nueva bienvenida, vencimiento de la suscripción y soporte por WhatsApp con QR. Mejoras de rendimiento, conexión y actualizaciones."
 }
