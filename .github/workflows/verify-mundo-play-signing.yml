@@ -50,3 +50,4 @@ jobs:
 # Run verification after configuring original signing secrets.
 # Retry after the original keystore secret was saved.
 # Verify after GitHub confirmed the keystore secret was added.
+# Run after the original keystore password was updated.
