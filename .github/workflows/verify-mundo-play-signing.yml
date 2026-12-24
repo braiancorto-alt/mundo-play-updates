@@ -36,3 +36,4 @@ jobs:
             exit 1
           fi
           echo 'Signing succeeded and the certificate matches Mundo Play 2.8.2.'
+# Run verification after configuring original signing secrets.
