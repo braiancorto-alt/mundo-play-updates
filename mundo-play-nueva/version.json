@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
+  "versionCode": 21,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.18",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.18.apk",
-  "sha256": "22445adadf255426686658983df953f469a8ee1904fff541d4351763fb0702e6",
-  "notes": "Reparación del inicio de Mundo Play en celular y televisión."
+  "versionName": "1.0.19",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.19.apk",
+  "sha256": "302835c78e273ed835e84c6a7cf9206354bc1769d374ef8b36ec48c8cd4d9295",
+  "notes": "Mi cuenta en Ajustes con vencimiento, conexiones disponibles y renovación por WhatsApp. Inicio y Atrás vuelven a la grilla de TV desde Películas y Series."
 }
