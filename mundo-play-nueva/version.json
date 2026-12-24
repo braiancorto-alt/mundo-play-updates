@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.3.apk",
-  "sha256": "781389d405ca78feb811cbc3bf63fb7799f500eb15adc675d1580a682b6a2860",
-  "notes": "Controles separados para TV, Pelis y Series, con siguiente episodio cuando está disponible."
+  "versionCode": 6,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.4.apk",
+  "sha256": "d23b58f6b530447af8ba52bfaf89739de288b3c22e982406d856c4d9de212d8d",
+  "notes": "Nueva grilla de TV, buscador y favoritos. Incluye adaptaciones de navegación para Android TV y TV Box genéricos."
 }
