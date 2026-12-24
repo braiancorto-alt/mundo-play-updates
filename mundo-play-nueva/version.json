@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.9",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.9.apk",
-  "sha256": "ad6073070ec2415c26ee3e847947fdab644d3a81faa1a00f22343271f8854471",
-  "notes": "Nuevo Inicio en Películas y Series con banner dinámico, Continuar viendo, Mi lista y carruseles de novedades, recomendaciones y géneros. Para celular, Android TV y TV Box."
+  "versionCode": 12,
+  "versionName": "1.0.10",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.10.apk",
+  "sha256": "4d67db95b475ea9bcfa4226d167e244795b66da48a724d63204c63bdd405d7fa",
+  "notes": "TV renovada con Todos, canales agrupados, atajos a Carpetas, favoritos y programa actual cuando haya guía. Para celular, Android TV y TV Box."
 }
