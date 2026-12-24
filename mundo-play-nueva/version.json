@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.12",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.12.apk",
-  "sha256": "8897cecaa974a626bbf16ac1cf54916b73eba962af8876b24d97d66a7862f23d",
-  "notes": "Mundo Play renueva el reproductor de TV con resolución de video, zapping rápido, reconexión automática, guía ampliada y Eventos por horario y estado. Para celular, Android TV y TV Box."
+  "versionCode": 15,
+  "versionName": "1.0.13",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.13.apk",
+  "sha256": "c4ddcec0b7f3c8c6c031b7f1be03d62b4c65ebff3b67e6b56f0d990971f4ad86",
+  "notes": "Multivista desde TV y el reproductor. Dos o tres canales, imagen en imagen, audio seleccionable y combinaciones guardadas. Hasta tres señales según tu cuenta y el equipo."
 }
