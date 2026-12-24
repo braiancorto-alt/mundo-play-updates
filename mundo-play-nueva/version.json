@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
+  "versionCode": 26,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.23",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.23.apk",
-  "sha256": "7e12e7a0dbd7bc5710183e5fd2a3e9a7da1a74b0ca70547f9e37d97c62ff5eb1",
-  "notes": "Buscador universal y voz, temporizador, siguiente episodio automático, señales alternativas y ajustes de conexión e inicio."
+  "versionName": "1.0.24",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.24.apk",
+  "sha256": "44097da953021acf1f0b950c6ceb9a297cb5426f88e1dcb46354d19c933ae607",
+  "notes": "TV sin estrellas en las tarjetas. Movete directamente entre canales y mantené OK o el dedo sobre uno para agregarlo o quitarlo de Favoritos."
 }
