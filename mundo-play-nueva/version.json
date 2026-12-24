@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
+  "versionCode": 25,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.22",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.22.apk",
-  "sha256": "4cbd52ae032d06ceeb6d62675bd61b62526a947affe2f6d2e09e6df73fd43349",
-  "notes": "Agenda visual de Eventos, filtros por deporte y Disney+ cuando esté disponible, señales alternativas y recordatorios."
+  "versionName": "1.0.23",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.23.apk",
+  "sha256": "7e12e7a0dbd7bc5710183e5fd2a3e9a7da1a74b0ca70547f9e37d97c62ff5eb1",
+  "notes": "Buscador universal y voz, temporizador, siguiente episodio automático, señales alternativas y ajustes de conexión e inicio."
 }
