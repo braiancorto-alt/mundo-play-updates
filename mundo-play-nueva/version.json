@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
+  "versionCode": 19,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.16",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.16.apk",
-  "sha256": "5895b4443e39f28c31af3634d7d896dde530e7f2bd1130b8daf6310cb91cfdba",
-  "notes": "Actualización de recuperación. Restaura el inicio de la versión 1.0.14. Instalá sobre la versión actual sin desinstalar."
+  "versionName": "1.0.17",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.17.apk",
+  "sha256": "c5c1e763a31f19cb7c56268a3f54ed8c029706ccd05321949d24cdecab793cca",
+  "notes": "Corrección de inicio en celular, Android TV y TV Box. Se separó el cálculo del vencimiento del tamaño de los controles de Ajustes."
 }
