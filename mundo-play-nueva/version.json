@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.5",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.5.apk",
-  "sha256": "7e89fd12a6dfa6fb8357ac6c0a478b4dfa4c313ba02aace5474c7257941e123b",
-  "notes": "Nombres más claros en las categorías de TV, Películas y Series, con rótulos sin emojis, banderas ni separadores decorativos."
+  "versionCode": 8,
+  "versionName": "1.0.6",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.6.apk",
+  "sha256": "fb86c49e6cdce51801b94dc35fd41026a4b5ce813fb4e68f2fb3f09d44ccbd4f",
+  "notes": "Nueva ficha de Películas, adaptada a celular, Android TV y TV Box, con Mi lista y Continuar viendo."
 }
