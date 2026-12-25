@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
+  "versionCode": 38,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.35",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.35.apk",
-  "sha256": "849909442470f7d65faea1653a0ab56db37958cbdafc320700d3deb16a022e45",
-  "notes": "Sincronización manual en red local y copias cifradas, fichas con tráiler y recomendaciones, modo cine y cuenta regresiva para el siguiente episodio."
+  "versionName": "1.0.36",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.36.apk",
+  "sha256": "0edf200ec8d94aa0c3614b48111ceda690e8550c725329c0183bd6b8ed649c05",
+  "notes": "Nuevo cartel de Siguiente episodio con miniatura, título, cuenta regresiva animada y botones para reproducir ahora o cancelar."
 }
