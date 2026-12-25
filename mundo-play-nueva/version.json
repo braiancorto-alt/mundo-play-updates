@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
+  "versionCode": 35,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.32",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.32.apk",
-  "sha256": "3cbb6a8c5f465bd179ff5c57403ff7e8b6e7f20b6fe563711650585be413af92",
-  "notes": "Se corrigieron los márgenes del encabezado y del menú inferior en Series, Películas y Eventos. Los pósteres se desplazan sin mover la cabecera."
+  "versionName": "1.0.33",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.33.apk",
+  "sha256": "ee37d01fee72d983896984b8816a251eb083b0c3163a9ae3ea9f1f63a03fa995",
+  "notes": "Menú lateral compacto en TV y TV Box, barra inferior en celular y accesos a Actualizar contenido y Ajustes."
 }
