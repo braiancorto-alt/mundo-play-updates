@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
+  "versionCode": 28,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.25",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.25.apk",
-  "sha256": "f0ead6310a38777c14bde99889ac23c965285c3fd3cdc25163c87ab9ca6e2709",
-  "notes": "TV en vivo. Los controles y la miniguía se ocultan tras 2,5 segundos de inactividad. Pulsá OK o tocá la pantalla para volver a verlos."
+  "versionName": "1.0.26",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.26.apk",
+  "sha256": "28883bc841270daa337591b1a06f0d178e26ff5311ff645500fd0f89182d24a9",
+  "notes": "Nuevo ingreso de Mundo Play con fondo de fútbol, películas y series. Elegí si querés recordar tu sesión y accedé a la ayuda por WhatsApp."
 }
