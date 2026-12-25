@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
+  "versionCode": 37,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.34",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.34.apk",
-  "sha256": "25c2aa93f4091dfe0f4c38ae52ef2061eddec2c215fa0c7dda990d06fc8888b5",
-  "notes": "Acceso a Buscar y Multivista con el control, Ajustes unificados, diagnóstico de red, filtros móviles y menor carga en TV Box."
+  "versionName": "1.0.35",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.35.apk",
+  "sha256": "849909442470f7d65faea1653a0ab56db37958cbdafc320700d3deb16a022e45",
+  "notes": "Sincronización manual en red local y copias cifradas, fichas con tráiler y recomendaciones, modo cine y cuenta regresiva para el siguiente episodio."
 }
