@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
+  "versionCode": 33,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.30",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.30.apk",
-  "sha256": "78eb22ef52600c3bda4497fde0440d3ad2e206b211ce4adb4aa3132ce5454c18",
-  "notes": "Nuevo Centro deportivo en Eventos. Elegí tu equipo, consultá los próximos partidos en hora argentina, programá recordatorios y cambiá de señal cuando haya alternativas disponibles."
+  "versionName": "1.0.31",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.31.apk",
+  "sha256": "ff38532e525382d2bedae494d40bb5d8e6f5fc7ce08fc5c5013e25d491902c31",
+  "notes": "Incluye Centro deportivo en Eventos. Buscar actualizaciones solicita una respuesta nueva y avisa si recibe datos anteriores o incompletos."
 }
