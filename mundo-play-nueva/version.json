@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
+  "versionCode": 31,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.28",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.28.apk",
-  "sha256": "77b805780da405d1b169d37ac655fd33688456360f4adfdbd309786d6e00590b",
-  "notes": "Nueva barra de navegación con íconos de colores, botones con relieve y foco celeste para el control remoto. Mejoras visuales en TV, Películas, Series, Eventos, Ajustes, búsqueda y reproducción."
+  "versionName": "1.0.29",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.29.apk",
+  "sha256": "e3b6aa1e9e691c6548413cb77c595ab72a8e1833b7eb51f8e0dd7e3ca838cc25",
+  "notes": "TV con logos y tarjetas más chicos. Ahora entran más canales por fila en las categorías, Favoritos y Últimos vistos. La grilla se adapta al ancho de la pantalla."
 }
