@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
+  "versionCode": 29,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.26",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.26.apk",
-  "sha256": "28883bc841270daa337591b1a06f0d178e26ff5311ff645500fd0f89182d24a9",
-  "notes": "Nuevo ingreso de Mundo Play con fondo de fútbol, películas y series. Elegí si querés recordar tu sesión y accedé a la ayuda por WhatsApp."
+  "versionName": "1.0.27",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.27.apk",
+  "sha256": "6a35b0e4511fa23e31b2550785e44dfe119c3f80c71f57c83939801df9e5ba4c",
+  "notes": "Eventos. El título, los botones y los filtros se mantienen visibles al recorrer la agenda en el celular."
 }
