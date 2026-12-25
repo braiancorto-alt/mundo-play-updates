@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
+  "versionCode": 34,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.31",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.31.apk",
-  "sha256": "ff38532e525382d2bedae494d40bb5d8e6f5fc7ce08fc5c5013e25d491902c31",
-  "notes": "Incluye Centro deportivo en Eventos. Buscar actualizaciones solicita una respuesta nueva y avisa si recibe datos anteriores o incompletos."
+  "versionName": "1.0.32",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.32.apk",
+  "sha256": "3cbb6a8c5f465bd179ff5c57403ff7e8b6e7f20b6fe563711650585be413af92",
+  "notes": "Se corrigieron los márgenes del encabezado y del menú inferior en Series, Películas y Eventos. Los pósteres se desplazan sin mover la cabecera."
 }
