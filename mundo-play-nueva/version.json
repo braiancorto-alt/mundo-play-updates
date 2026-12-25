@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
+  "versionCode": 36,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.33",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.33.apk",
-  "sha256": "ee37d01fee72d983896984b8816a251eb083b0c3163a9ae3ea9f1f63a03fa995",
-  "notes": "Menú lateral compacto en TV y TV Box, barra inferior en celular y accesos a Actualizar contenido y Ajustes."
+  "versionName": "1.0.34",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.34.apk",
+  "sha256": "25c2aa93f4091dfe0f4c38ae52ef2061eddec2c215fa0c7dda990d06fc8888b5",
+  "notes": "Acceso a Buscar y Multivista con el control, Ajustes unificados, diagnóstico de red, filtros móviles y menor carga en TV Box."
 }
