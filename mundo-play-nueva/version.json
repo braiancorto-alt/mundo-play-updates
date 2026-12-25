@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
+  "versionCode": 32,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.29",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.29.apk",
-  "sha256": "e3b6aa1e9e691c6548413cb77c595ab72a8e1833b7eb51f8e0dd7e3ca838cc25",
-  "notes": "TV con logos y tarjetas más chicos. Ahora entran más canales por fila en las categorías, Favoritos y Últimos vistos. La grilla se adapta al ancho de la pantalla."
+  "versionName": "1.0.30",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.30.apk",
+  "sha256": "78eb22ef52600c3bda4497fde0440d3ad2e206b211ce4adb4aa3132ce5454c18",
+  "notes": "Nuevo Centro deportivo en Eventos. Elegí tu equipo, consultá los próximos partidos en hora argentina, programá recordatorios y cambiá de señal cuando haya alternativas disponibles."
 }
