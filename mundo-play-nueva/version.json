@@ -1,9 +1,9 @@
 {
-  "versionCode": 40,
+  "versionCode": 41,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.38",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.38.apk",
-  "sha256": "32e1c014808b0fea3a7aaaa0cf17400f765115675ae2281efaec853f252c0035",
-  "notes": "Guía de TV por horarios, zapping más ágil con logos y accesos rápidos de audio, subtítulos, velocidad, bloqueo táctil y salto de intro cuando esté disponible."
+  "versionName": "1.0.39",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.39.apk",
+  "sha256": "1db47a0e8f65ef54688fa93fcb434c4b36468b015744717eef64ecef6df5cd5c",
+  "notes": "Nuevas fichas con fondos, reparto, tráiler y recomendaciones. Buscar todo incorpora resultados al escribir, sugerencias, historial y búsqueda por actor o género cuando hay datos."
 }
