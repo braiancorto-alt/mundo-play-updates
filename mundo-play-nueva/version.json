@@ -1,9 +1,9 @@
 {
-  "versionCode": 47,
+  "versionCode": 48,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.45",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.45.apk",
-  "sha256": "05c7323817a55ed2cc0f25581d6989e4b2d0b9f125a000735328fe153fbd9239",
-  "notes": "Miniguía con OK, tráilers automáticos, inicio rápido y búsqueda inteligente."
+  "versionName": "1.0.46",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.46.apk",
+  "sha256": "5b957a5d65915a9ef921fe1c1ab512726e425bb930b917916afce93191bc08a8",
+  "notes": "Cinema Mode en películas y series con tráiler integrado. Zapping visual con logos y programación."
 }
