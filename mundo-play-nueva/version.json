@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
+  "versionCode": 39,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.36",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.36.apk",
-  "sha256": "0edf200ec8d94aa0c3614b48111ceda690e8550c725329c0183bd6b8ed649c05",
-  "notes": "Nuevo cartel de Siguiente episodio con miniatura, título, cuenta regresiva animada y botones para reproducir ahora o cancelar."
+  "versionName": "1.0.37",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.37.apk",
+  "sha256": "a124a54d12c608ebad292d72a75486f7ad9a1ffb4262b14c7bd778bfeec41239",
+  "notes": "Corrección en celulares para que la barra de estado no tape Volver ni el encabezado de las fichas de Series y Películas."
 }
