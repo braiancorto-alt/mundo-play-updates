@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
+  "versionCode": 45,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.42",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.42.apk",
-  "sha256": "4adfa5382277e592d0ce6e2b5bda810d016837f719d2cba70c743cc27d7e9acc",
-  "notes": "Carpetas de TV agrupadas, Argentina Regionales segunda y Deportes Internacionales en el puesto 11. Mantené presionada una carpeta para cambiar su posición."
+  "versionName": "1.0.43",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.43.apk",
+  "sha256": "d5d302cfd6e8ea68a97d7057b4d7df7234d7ebfccd9bf0b55d4350c77adcb450",
+  "notes": "Nueva grilla de TV con logos renovados, iluminación por canal, foco turquesa e insignias de calidad cuando el proveedor la indica."
 }
