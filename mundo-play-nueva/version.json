@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
+  "versionCode": 42,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.39",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.39.apk",
-  "sha256": "1db47a0e8f65ef54688fa93fcb434c4b36468b015744717eef64ecef6df5cd5c",
-  "notes": "Nuevas fichas con fondos, reparto, tráiler y recomendaciones. Buscar todo incorpora resultados al escribir, sugerencias, historial y búsqueda por actor o género cuando hay datos."
+  "versionName": "1.0.40",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.40.apk",
+  "sha256": "8f1b72eee002b40689186f83cdcd03953f75bd176c588334ed06732fbdf5772c",
+  "notes": "Ajustes renovados con Mi cuenta, apariencia, preferencias del reproductor, conexión, actualizaciones, ayuda y dispositivo."
 }
