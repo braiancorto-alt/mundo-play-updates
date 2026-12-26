@@ -1,9 +1,9 @@
 {
-  "versionCode": 45,
+  "versionCode": 46,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.43",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.43.apk",
-  "sha256": "d5d302cfd6e8ea68a97d7057b4d7df7234d7ebfccd9bf0b55d4350c77adcb450",
-  "notes": "Nueva grilla de TV con logos renovados, iluminación por canal, foco turquesa e insignias de calidad cuando el proveedor la indica."
+  "versionName": "1.0.44",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.44.apk",
+  "sha256": "2516206618913691213cd68414dfb687ea5909d2ad0ee12ff9285daefc4a54ed",
+  "notes": "Instant Play para canales y episodios cuando haya capacidad, transiciones y ahorro de datos."
 }
