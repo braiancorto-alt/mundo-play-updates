@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
+  "versionCode": 40,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.37",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.37.apk",
-  "sha256": "a124a54d12c608ebad292d72a75486f7ad9a1ffb4262b14c7bd778bfeec41239",
-  "notes": "Corrección en celulares para que la barra de estado no tape Volver ni el encabezado de las fichas de Series y Películas."
+  "versionName": "1.0.38",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.38.apk",
+  "sha256": "32e1c014808b0fea3a7aaaa0cf17400f765115675ae2281efaec853f252c0035",
+  "notes": "Guía de TV por horarios, zapping más ágil con logos y accesos rápidos de audio, subtítulos, velocidad, bloqueo táctil y salto de intro cuando esté disponible."
 }
