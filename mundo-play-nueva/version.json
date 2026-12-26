@@ -1,9 +1,9 @@
 {
-  "versionCode": 42,
+  "versionCode": 43,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.40",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.40.apk",
-  "sha256": "8f1b72eee002b40689186f83cdcd03953f75bd176c588334ed06732fbdf5772c",
-  "notes": "Ajustes renovados con Mi cuenta, apariencia, preferencias del reproductor, conexión, actualizaciones, ayuda y dispositivo."
+  "versionName": "1.0.41",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.41.apk",
+  "sha256": "467bd49e37508707d156a17315b6ed8463fccf23372a68d876a68a4e0a33c71b",
+  "notes": "TV con Deportes primero, nombres corregidos, carpetas ordenadas y selección de señales alternativas."
 }
