@@ -1,9 +1,9 @@
 {
-  "versionCode": 48,
+  "versionCode": 49,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.46",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.46.apk",
-  "sha256": "5b957a5d65915a9ef921fe1c1ab512726e425bb930b917916afce93191bc08a8",
-  "notes": "Cinema Mode en películas y series con tráiler integrado. Zapping visual con logos y programación."
+  "versionName": "1.0.47",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.47.apk",
+  "sha256": "202b91cfcfcf19836cea0379f0da6817bcff6007615c25a31d1fb0fad66da56e",
+  "notes": "Canales 24/7 con nombres, orden y logos renovados. Cabecera adaptada a las barras del sistema."
 }
