@@ -1,9 +1,9 @@
 {
-  "versionCode": 43,
+  "versionCode": 44,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.41",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.41.apk",
-  "sha256": "467bd49e37508707d156a17315b6ed8463fccf23372a68d876a68a4e0a33c71b",
-  "notes": "TV con Deportes primero, nombres corregidos, carpetas ordenadas y selección de señales alternativas."
+  "versionName": "1.0.42",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.42.apk",
+  "sha256": "4adfa5382277e592d0ce6e2b5bda810d016837f719d2cba70c743cc27d7e9acc",
+  "notes": "Carpetas de TV agrupadas, Argentina Regionales segunda y Deportes Internacionales en el puesto 11. Mantené presionada una carpeta para cambiar su posición."
 }
