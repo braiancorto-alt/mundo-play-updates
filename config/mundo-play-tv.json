@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 5,
-  "updatedAt": "2026-12-21T13:23:05.628Z",
+  "revision": 6,
+  "updatedAt": "2026-12-26T17:47:29.076Z",
   "servers": [
     {
       "id": "primary",
@@ -31,7 +31,8 @@
       "PERÚ",
       "URUGUAY",
       "⭐⚽ DAZN | MOVISTAR | SKY",
-      "❌ ADULTOS❌"
+      "❌ ADULTOS❌",
+      "24/7 TV GO"
     ],
     "orderIds": [
       "46",
@@ -52,7 +53,8 @@
       "44",
       "75",
       "358",
-      "50"
+      "50",
+      "134"
     ],
     "hidden": [
       "⚽ DEPORTES CHILE",
@@ -92,7 +94,6 @@
       "USA | LATINOS",
       "USA | LOCALS",
       "VENEZUELA",
-      "24/7 TV GO",
       "RADIOS COSTA RICA",
       "RADIOS GUATE",
       "RADIOS VENEZUELA"
@@ -135,7 +136,6 @@
       "111",
       "76",
       "48",
-      "134",
       "255",
       "250",
       "245"
