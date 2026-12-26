@@ -1,9 +1,9 @@
 {
-  "versionCode": 46,
+  "versionCode": 47,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.44",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.44.apk",
-  "sha256": "2516206618913691213cd68414dfb687ea5909d2ad0ee12ff9285daefc4a54ed",
-  "notes": "Instant Play para canales y episodios cuando haya capacidad, transiciones y ahorro de datos."
+  "versionName": "1.0.45",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.45.apk",
+  "sha256": "05c7323817a55ed2cc0f25581d6989e4b2d0b9f125a000735328fe153fbd9239",
+  "notes": "Miniguía con OK, tráilers automáticos, inicio rápido y búsqueda inteligente."
 }
