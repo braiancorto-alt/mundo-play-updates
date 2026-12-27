@@ -1,9 +1,9 @@
 {
-  "versionCode": 51,
+  "versionCode": 52,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.49",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.49.apk",
-  "sha256": "23fd94b6876069c23d2ff5d04842965cd93ea4543b89c31d3f88788618c7cb91",
-  "notes": "Nueva grilla en TV, Películas y Series. Recorré cada carpeta deslizando o con las flechas, sin abrir Ver todos. Guía por fila en TV."
+  "versionName": "1.0.50",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.50.apk",
+  "sha256": "afb55c782444a5c46b2f9bf1fbcf4313d640bfad76bab0cf224311881f2268b6",
+  "notes": "Más espacio en TV. Quitamos la programación debajo de los carruseles. La guía sigue disponible en el reproductor."
 }
