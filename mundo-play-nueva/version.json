@@ -1,9 +1,9 @@
 {
-  "versionCode": 53,
+  "versionCode": 54,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.51",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.51.apk",
-  "sha256": "2df293a1b2023c4cfb6b326a070473bc40de01c8575aeee6b1d9d2b1d9e2a60b",
-  "notes": "Modo liviano automático desde el arranque. Menos memoria para imágenes, carga progresiva y diagnóstico local. Para celular, Android TV y TV Box."
+  "versionName": "1.0.52",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.52.apk",
+  "sha256": "3cb1c4fab6a203f0996b94e1996f6617cdada9c9ea7f9768d918b9ea1d5aceb5",
+  "notes": "Centro Deportivo con Argentina primero y 38 competiciones. Agenda según señales disponibles."
 }
