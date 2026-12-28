@@ -1,9 +1,9 @@
 {
-  "versionCode": 54,
+  "versionCode": 55,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.52",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.52.apk",
-  "sha256": "3cb1c4fab6a203f0996b94e1996f6617cdada9c9ea7f9768d918b9ea1d5aceb5",
-  "notes": "Centro Deportivo con Argentina primero y 38 competiciones. Agenda según señales disponibles."
+  "versionName": "1.0.53",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.53.apk",
+  "sha256": "0dc898730c3c71f5b418916b2dbef4779a32ca69239e1710d56cca5d5a2cdb07",
+  "notes": "TV en vivo sin ×2. Selección y cambio automático de señal, memoria de la última señal estable y selector manual en el reproductor."
 }
