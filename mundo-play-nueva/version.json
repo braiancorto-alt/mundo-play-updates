@@ -1,9 +1,9 @@
 {
-  "versionCode": 55,
+  "versionCode": 56,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.53",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.53.apk",
-  "sha256": "0dc898730c3c71f5b418916b2dbef4779a32ca69239e1710d56cca5d5a2cdb07",
-  "notes": "TV en vivo sin ×2. Selección y cambio automático de señal, memoria de la última señal estable y selector manual en el reproductor."
+  "versionName": "1.0.54",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.54.apk",
+  "sha256": "eb4e19e78dbedcd977ec6c40373102e437a0c6e029341ec76af2cfb6d9bf9566",
+  "notes": "Diagnóstico de señales en Ajustes > Conexión y rendimiento. Compará el arranque, la resolución y los cortes de Mundo Play, DarkCristian y Aidelia sin cambiar tu grilla."
 }
