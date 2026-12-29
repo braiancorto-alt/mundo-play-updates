@@ -1,9 +1,9 @@
 {
-  "versionCode": 56,
+  "versionCode": 57,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.54",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.54.apk",
-  "sha256": "eb4e19e78dbedcd977ec6c40373102e437a0c6e029341ec76af2cfb6d9bf9566",
-  "notes": "Diagnóstico de señales en Ajustes > Conexión y rendimiento. Compará el arranque, la resolución y los cortes de Mundo Play, DarkCristian y Aidelia sin cambiar tu grilla."
+  "versionName": "1.0.55",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.55.apk",
+  "sha256": "d5e2fc63f22a0657837346df326814ce198883989aee3ed1dc50028a2cd6ae46",
+  "notes": "Nuevo ingreso con mosaico de cine y deportes, controles para celular, Android TV y TV Box y paso directo a TV sin mostrar el menú anterior."
 }
