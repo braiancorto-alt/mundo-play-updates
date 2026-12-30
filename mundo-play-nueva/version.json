@@ -1,9 +1,9 @@
 {
-  "versionCode": 58,
+  "versionCode": 59,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.56",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.56.apk",
-  "sha256": "fa6a141396b42dbef35c895f4544f3f5ff4e2345c15765bb570ed10a2b36479e",
-  "notes": "APK más liviana con imágenes sin pérdida y menor consumo de memoria para los iconos de Ajustes y Siguiente episodio."
+  "versionName": "1.0.57",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.57.apk",
+  "sha256": "0cb8b16b55f4c42339da64ccea4712d1b3e40f2993df2988da5e12d4e1e61d45",
+  "notes": "Compatibilidad automática con TV Box y WebView antiguos. Menú lateral, carga progresiva, recuperación de la grilla y diagnóstico con reintento. TV Go sigue como principal."
 }
