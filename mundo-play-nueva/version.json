@@ -1,9 +1,9 @@
 {
-  "versionCode": 57,
+  "versionCode": 58,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.55",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.55.apk",
-  "sha256": "d5e2fc63f22a0657837346df326814ce198883989aee3ed1dc50028a2cd6ae46",
-  "notes": "Nuevo ingreso con mosaico de cine y deportes, controles para celular, Android TV y TV Box y paso directo a TV sin mostrar el menú anterior."
+  "versionName": "1.0.56",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.56.apk",
+  "sha256": "fa6a141396b42dbef35c895f4544f3f5ff4e2345c15765bb570ed10a2b36479e",
+  "notes": "APK más liviana con imágenes sin pérdida y menor consumo de memoria para los iconos de Ajustes y Siguiente episodio."
 }
