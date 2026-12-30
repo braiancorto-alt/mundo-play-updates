@@ -1,0 +1,8 @@
+{
+  "package": "com.mundoplay.classic",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-classic/MundoPlayClassic.apk",
+  "sha256": "e36937a9aeef65d74597c2dbcb74266b91600dc81393a88e7a60e4a402693d19",
+  "notes": "Primera edición de Mundo Play Classic. TV, películas, series, Kids, eventos y favoritos en tres columnas."
+}
