@@ -1,8 +1,8 @@
 {
   "package": "com.mundoplay.classic",
-  "versionName": "1.0.1",
-  "versionCode": 2,
+  "versionName": "1.0.2",
+  "versionCode": 3,
   "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-classic/MundoPlayClassic.apk",
-  "sha256": "d8110f1b32f8e83399a611c1276b6c888f3aedf2b74f38bec489f8971fd1119d",
-  "notes": "Carpetas, orden, logos y nombres de Mundo Play. Contadores por categoría y nuevos Ajustes de Classic."
+  "sha256": "9c36f667a8895f52de416e09940307aeedd2ede6633218871501a8657673a817",
+  "notes": "Zapping inteligente, inicio en el último canal, accesos rápidos, miniguía y modo liviano. Kids pasa a Infantiles en TV."
 }
