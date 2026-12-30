@@ -1,8 +1,8 @@
 {
   "package": "com.mundoplay.classic",
-  "versionName": "1.0.3",
-  "versionCode": 4,
+  "versionName": "1.0.4",
+  "versionCode": 5,
   "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-classic/MundoPlayClassic.apk",
-  "sha256": "2eca867fd73aba899f443739c3576bc2d18ee22104c9295f1fe8ff3dc96d52f5",
-  "notes": "Películas y Series renovadas. Mi lista, Continuar viendo, fichas, temporadas y nuevos controles de reproducción."
+  "sha256": "57070caf16c19bd1164fc5509ca68dbbdab8e1f27feea1142ee30efbad8531d5",
+  "notes": "Centro Deportivo, buscador universal con voz, miniguía por carpetas, diagnóstico de conexión y nuevo ingreso."
 }
