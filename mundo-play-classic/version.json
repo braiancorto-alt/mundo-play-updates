@@ -1,8 +1,8 @@
 {
   "package": "com.mundoplay.classic",
-  "versionName": "1.0.8",
-  "versionCode": 9,
+  "versionName": "1.0.8.1",
+  "versionCode": 10,
   "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-classic/MundoPlayClassic.apk",
-  "sha256": "e44ee25dd3bf0b02963a11f68753ebf1bf60a95f0308c210413aadd8d48a4959",
-  "notes": "Películas y Series con fichas panorámicas y episodios. Cinco temas, inicio personalizado, estado de conexión y mejoras para TV Box y zapping."
+  "sha256": "7a9de28ea4b1fc92847c7a32443eaf1a4eba3d2dfcb174e7adfe49da2822dbdc",
+  "notes": "Actualización de privacidad en el ingreso, Mi cuenta y el Centro de ayuda."
 }
