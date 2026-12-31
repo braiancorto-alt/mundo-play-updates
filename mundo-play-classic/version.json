@@ -1,8 +1,8 @@
 {
   "package": "com.mundoplay.classic",
-  "versionName": "1.0.5",
-  "versionCode": 6,
+  "versionName": "1.0.6",
+  "versionCode": 7,
   "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-classic/MundoPlayClassic.apk",
-  "sha256": "dd9d21bb7f87b5c2397b314e8f8317450ca1dd57a1ef82afe107069eb5323e3c",
-  "notes": "Más logos, nombres limpios, Adultos con PIN, señales de TV Go, renovación del catálogo y exportación CSV."
+  "sha256": "4928cbb0414f48e435daead6e14fbd10315889e93652d448d1f460e446a30df9",
+  "notes": "Mundo Play Classic en el ingreso, el catálogo, los ajustes y la ayuda. Elegí la señal principal o una alternativa desde el reproductor."
 }
