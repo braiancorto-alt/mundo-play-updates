@@ -1,8 +1,9 @@
 {
   "package": "com.mundoplay.classic",
-  "versionName": "1.0.8.2",
-  "versionCode": 11,
+  "versionName": "1.0.9",
+  "versionCode": 12,
   "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-classic/MundoPlayClassic.apk",
-  "sha256": "a534d2b45c723452aa431887cca40ebb163683a3754f4ffbf3a0a57b34581579",
-  "notes": "Carpetas con nombres en Películas y Series y navegación con el control remoto para actualizar Classic."
+  "sha256": "9313ab5e443b84b60111cf269c18893ef393853eaddfd557e6a440a25ba7c97a",
+  "bytes": 6354960,
+  "notes": "Zapping con precarga, carpetas renovadas, vista previa con FPS, atajos de control y descargas reanudables."
 }
