@@ -1,8 +1,8 @@
 {
   "package": "com.mundoplay.classic",
-  "versionName": "1.0.8.1",
-  "versionCode": 10,
+  "versionName": "1.0.8.2",
+  "versionCode": 11,
   "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-classic/MundoPlayClassic.apk",
-  "sha256": "7a9de28ea4b1fc92847c7a32443eaf1a4eba3d2dfcb174e7adfe49da2822dbdc",
-  "notes": "Actualización de privacidad en el ingreso, Mi cuenta y el Centro de ayuda."
+  "sha256": "a534d2b45c723452aa431887cca40ebb163683a3754f4ffbf3a0a57b34581579",
+  "notes": "Carpetas con nombres en Películas y Series y navegación con el control remoto para actualizar Classic."
 }
