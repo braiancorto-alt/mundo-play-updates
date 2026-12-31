@@ -1,8 +1,8 @@
 {
   "package": "com.mundoplay.classic",
-  "versionName": "1.0.6",
-  "versionCode": 7,
+  "versionName": "1.0.7",
+  "versionCode": 8,
   "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-classic/MundoPlayClassic.apk",
-  "sha256": "4928cbb0414f48e435daead6e14fbd10315889e93652d448d1f460e446a30df9",
-  "notes": "Mundo Play Classic en el ingreso, el catálogo, los ajustes y la ayuda. Elegí la señal principal o una alternativa desde el reproductor."
+  "sha256": "f693052f887e92472ec67a185bb20ddb15abde6ff6890edf1541b8f150daa5b3",
+  "notes": "Nuevos controles de TV, películas y series, gestos táctiles, velocidad, episodios y cuenta regresiva."
 }
