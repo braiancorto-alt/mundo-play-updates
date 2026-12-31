@@ -1,8 +1,8 @@
 {
   "package": "com.mundoplay.classic",
-  "versionName": "1.0.7",
-  "versionCode": 8,
+  "versionName": "1.0.8",
+  "versionCode": 9,
   "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-classic/MundoPlayClassic.apk",
-  "sha256": "f693052f887e92472ec67a185bb20ddb15abde6ff6890edf1541b8f150daa5b3",
-  "notes": "Nuevos controles de TV, películas y series, gestos táctiles, velocidad, episodios y cuenta regresiva."
+  "sha256": "e44ee25dd3bf0b02963a11f68753ebf1bf60a95f0308c210413aadd8d48a4959",
+  "notes": "Películas y Series con fichas panorámicas y episodios. Cinco temas, inicio personalizado, estado de conexión y mejoras para TV Box y zapping."
 }
