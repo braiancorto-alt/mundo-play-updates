@@ -1,9 +1,9 @@
 {
-  "versionCode": 59,
+  "versionCode": 60,
   "mandatory": false,
   "minVersionCode": 0,
-  "versionName": "1.0.57",
-  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.57.apk",
-  "sha256": "0cb8b16b55f4c42339da64ccea4712d1b3e40f2993df2988da5e12d4e1e61d45",
-  "notes": "Compatibilidad automática con TV Box y WebView antiguos. Menú lateral, carga progresiva, recuperación de la grilla y diagnóstico con reintento. TV Go sigue como principal."
+  "versionName": "1.0.58",
+  "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-nueva/Mundo_Play_Nueva_1.0.58.apk",
+  "sha256": "acbd79419845621029a50af51381739c80fe648e58275a707dbf6e986f832efd",
+  "notes": "Actualización de privacidad en ingreso, cuenta, vencimientos y ayuda."
 }
