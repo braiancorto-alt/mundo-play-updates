@@ -1,9 +1,9 @@
 {
   "package": "com.mundoplay.classic",
-  "versionName": "1.0.9",
-  "versionCode": 12,
+  "versionName": "1.0.10",
+  "versionCode": 13,
   "apkUrl": "https://raw.githubusercontent.com/braiancorto-alt/mundo-play-updates/main/mundo-play-classic/MundoPlayClassic.apk",
-  "sha256": "9313ab5e443b84b60111cf269c18893ef393853eaddfd557e6a440a25ba7c97a",
-  "bytes": 6354960,
-  "notes": "Zapping con precarga, carpetas renovadas, vista previa con FPS, atajos de control y descargas reanudables."
+  "sha256": "e3a6723ddcb3c31c7c8eae9e01907103419be3222bb929d2a234d5ec47eb1627",
+  "bytes": 6363152,
+  "notes": "Nueva grilla de pósteres en Películas y Series, búsqueda, orden, valoraciones, progreso y fichas ampliadas."
 }
